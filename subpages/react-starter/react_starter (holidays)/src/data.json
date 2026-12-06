@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Fiestas Patrias",
+    "artist": "Each year in mid-September, Chile has a 2-3-day celebration honoring the creation of its first government.",
+  
+    "topic": "holidays",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Bandera_Chile_Paseo_Bulnes.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+
+
+  },
+  {
+    "title": "Military Parade",
+    "artist": "During the second half of Fiestas Patrias, Chile has a military parade for its army to commemorate its formation.",
+  
+    "topic": "holidays",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Parada_Militar_2026%28Desfile%29-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+  },
+  {
+    "title": "Navy Day",
+    "artist": "Chilean Navy Day is a national holiday celebrated on May 21. It commemorates the Battle of Iquique from 1879, during which a Chilean boat was sunk by Peruvian forces.",
+  
+    "topic": "holidays",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/IquiqueMonumentValpo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Sopaipillas",
+    "artist": "A Hispanic fried pastry usually made using leavened bread and butter. Was historically used as a simple alternative to baking.",
+  
+    "topic": "food",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sopaipillas_pasadas.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+
+
+  },
+  {
+    "title": "Empanadas",
+    "artist": "Another Hispanic fried pastry that can be filled with ingredients. Often filled with meat, cheese, and olives, among other things.",
+  
+    "topic": "food",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Dsc06292-cronistas-empanadas.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+  },
+  {
+    "title": "Pulmay",
+    "artist": "This is a classic Chilean dish made by combining meat and vegetables in a pan, then covering and steaming them. It often uses seafood combined with potatoes.",
+  
+    "topic": "food",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/18/Pulmay_en_plato_2_-_Flickr_-_juan.torresv.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+  }
+]

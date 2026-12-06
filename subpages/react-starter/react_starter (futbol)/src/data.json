@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Chile National Football Team",
+    "artist": "The Chilean national soccer team has made nine World Cup appearances, their best performance being 3rd place in 1962.",
+  
+    "topic": "futbol",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Icono_de_Chile_antigua.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+
+
+  },
+  {
+    "title": "Copa America",
+    "artist": "In 2015 and 2016, the Chile national team won the Copa América final against Argentina, two years in a row.",
+  
+    "topic": "futbol",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Copa_América_Centenario_–_Text_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+  },
+  {
+    "title": "Liga de Primera",
+    "artist": "This is the highest national soccer league in Chile. It hosts competitions between sixteen member clubs.",
+  
+    "topic": "futbol",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Festejos_de_jugadores_e_hinchas_de_Universidad_Católica_tras_la_obtención_del_tetracampeonato_2018-2021.jpg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+]
